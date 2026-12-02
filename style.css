@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #111827;
+    padding: 32px 16px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.task-section {
+    flex: 1 1 380px;
+    max-width: 440px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #374151;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 2px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.form-group.error input {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+}
+
+.form-group.error label {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.form-group.valid input {
+    border-color: #16a34a;
+    background-color: #f0fdf4;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 11px;
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #e5e7eb;
+    color: #111827;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #d1d5db;
+}
+
+.palette-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+.palette-box input[type="color"] {
+    width: 48px;
+    height: 32px;
+    border: none;
+    cursor: pointer;
+    background: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    user-select: none;
+}
+
+td {
+    width: 16.66%;
+    height: 54px;
+    border: 1px solid #111827;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}

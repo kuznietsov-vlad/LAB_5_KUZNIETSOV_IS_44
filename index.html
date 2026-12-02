@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кузнєцов Владислав Юрійович, ІС-44, ЛР-5, Варіант 7</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Завдання 1: Форма для заповнення -->
+        <section class="task-section">
+            <h2>Форма для заповнення (Варіант 7)</h2>
+            <form id="validation-form" novalidate>
+                <div class="form-group" id="group-pib">
+                    <label for="pib">ПІБ (формат: Прізвище І.Б.)</label>
+                    <input type="text" id="pib" name="pib" placeholder="Кузнєцов В.Ю.">
+                </div>
+
+                <div class="form-group" id="group-variant">
+                    <label for="variant">Варіант (формат: ЧЧ)</label>
+                    <input type="text" id="variant" name="variant" placeholder="07">
+                </div>
+
+                <div class="form-group" id="group-phone">
+                    <label for="phone">Телефон (формат: (ЧЧЧ)-ЧЧЧ-ЧЧ-ЧЧ)</label>
+                    <input type="text" id="phone" name="phone" placeholder="(099)-123-45-67">
+                </div>
+
+                <div class="form-group" id="group-faculty">
+                    <label for="faculty">Факультет (формат: ТТТТ)</label>
+                    <input type="text" id="faculty" name="faculty" placeholder="ФІОТ">
+                </div>
+
+                <div class="form-group" id="group-address">
+                    <label for="address">Адреса (формат: м. ЧЧЧЧЧЧ)</label>
+                    <input type="text" id="address" name="address" placeholder="м. 123456">
+                </div>
+
+                <button type="submit" class="btn-submit">Підтвердити</button>
+            </form>
+        </section>
+
+        <!-- Завдання 2: Таблиця 6x6 -->
+        <section class="task-section">
+            <h2>Таблиця 6×6 (Клітинка варіанта № 7)</h2>
+            <div class="palette-box">
+                <label for="color-picker">Оберіть колір з палітри (для Click та dblClick):</label>
+                <input type="color" id="color-picker" value="#ff0000">
+            </div>
+            <table id="grid-table"></table>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
